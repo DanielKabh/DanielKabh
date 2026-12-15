@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Daniel Bou Hamdan 👋
 
-<!--
-**DanielKabh/DanielKabh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student in Computer and Communications Engineering (CCE) at LIU, Lebanon. I build web apps end to end, from the frontend to the login flow.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Zap Tech** — an e-commerce website I designed and built on my own. Live at [zaptechlb.com](https://zaptechlb.com)
+- **Costera** — a restaurant food-cost tracker built in a team for the TechTalks software engineering internship. I work on the frontend and built the login page (Next.js).
+
+## Tech
+
+Next.js · JavaScript · HTML · CSS · Git
+
+## Contact
+
+- Website: [zaptechlb.com](https://zaptechlb.com)
+- Languages: English, French, Arabic
