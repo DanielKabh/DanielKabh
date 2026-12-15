@@ -5,7 +5,7 @@ Master's student in Computer and Communications Engineering (CCE) at LIU, Lebano
 ## Projects
 
 - **Zap Tech** — an e-commerce website I designed and built on my own. Live at [zaptechlb.com](https://zaptechlb.com)
-- **Costera** — a restaurant food-cost tracker built in a team for the TechTalks software engineering internship. I work on the frontend and built the login page (Next.js).
+- **Costera** — a restaurant food-cost tracker built in a team for the TechTalks software engineering internship. I built all the frontend pages (Next.js).
 
 ## Tech
 
